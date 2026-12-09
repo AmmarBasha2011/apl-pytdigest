@@ -1,20 +1,20 @@
 {
-  "name": "pytdigest",
-  "package": "pytdigest",
-  "version": "1.0.0",
-  "title": "مكتبة pytdigest — مكتبة pytdigest للغة APL للغة APL",
-  "description": "مكتبة pytdigest للغة APL. كلمات عربية للغة APL تلف حزمة pytdigest.",
-  "entry": "pytdigest_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytdigest"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytdigest"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytdigest"
+ "name": "pytdigest",
+ "package": "pytdigest",
+ "version": "1.0.0",
+ "title": "مكتبة pytdigest للغة APL",
+ "description": "مكتبة pytdigest للغة APL. كلمات عربية للغة APL تلف حزمة pytdigest.",
+ "entry": "pytdigest_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytdigest"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytdigest"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytdigest"
 }
