@@ -3,7 +3,7 @@
  "package": "pytdigest",
  "version": "1.0.0",
  "title": "مكتبة pytdigest للغة APL",
- "description": "مكتبة pytdigest للغة APL. كلمات عربية للغة APL تلف حزمة pytdigest.",
+ "description": "حساب المئينات بسرعة بأسماء عربية: المراكز والدمج.",
  "entry": "pytdigest_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
