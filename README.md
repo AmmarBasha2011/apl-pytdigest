@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pytdigest للغة APL
 
 مكتبة pytdigest للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytdigest`.
